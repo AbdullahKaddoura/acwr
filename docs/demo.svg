@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="514" height="473"
+     viewBox="0 0 514 473" role="img" aria-label="acwr">
+  <style>
+    text { font: 13px ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo,
+            Consolas, monospace; white-space: pre; }
+    .title { fill: #6e7681; font-size: 12px; }
+  </style>
+  <rect width="514" height="473" rx="10" fill="#0d1117"/>
+  <rect width="514" height="48" rx="10" fill="#161b22"/>
+  <rect y="38" width="514" height="10" fill="#161b22"/>
+  <line x1="0" y1="48" x2="514" y2="48" stroke="#30363d" stroke-width="1"/>
+  <circle cx="22" cy="24" r="6" fill="#ff5f57"/><circle cx="41" cy="24" r="6" fill="#febc2e"/><circle cx="60" cy="24" r="6" fill="#28c840"/>
+  <text class="title" x="257.0" y="28" text-anchor="middle">acwr</text>
+  <text x="22" y="54" fill="#e6edf3" xml:space="preserve">$ acwr example.csv</text><text x="22" y="75" fill="#c9d1d9" xml:space="preserve"></text><text x="22" y="96" fill="#6e7681" xml:space="preserve">  42 days · rolling · 7:28</text><text x="22" y="117" fill="#79b8ff" xml:space="preserve">  load  ▄▄▄▄▃▄▁▅▄▅▄▄▄▁▃▄▄▄▃▂▁▃▃▄▄▄▃▁▇▇▇███▁▇▇▇▇█▇▁</text><text x="22" y="138" fill="#7ee787" xml:space="preserve">  acwr  ▁▂▄▅▆▇███▇▇▆▅▄▄</text><text x="22" y="159" fill="#c9d1d9" xml:space="preserve"></text><text x="22" y="180" fill="#6e7681" xml:space="preserve">day            load    acute  chronic  ratio</text><text x="22" y="201" fill="#6e7681" xml:space="preserve">──────────────────────────────────────────────────</text><text x="22" y="222" fill="#ff7b72" xml:space="preserve">2026-07-05      0.0    475.9    283.8   1.68 ■ high_risk</text><text x="22" y="243" fill="#ff7b72" xml:space="preserve">2026-07-06    483.0    467.9    289.4   1.62 ■ high_risk</text><text x="22" y="264" fill="#ff7b72" xml:space="preserve">2026-07-07    476.0    458.1    296.2   1.55 ■ high_risk</text><text x="22" y="285" fill="#ff7b72" xml:space="preserve">2026-07-08    499.0    460.9    302.5   1.52 ■ high_risk</text><text x="22" y="306" fill="#e3b341" xml:space="preserve">2026-07-09    514.0    445.3    311.0   1.43 ▲ caution</text><text x="22" y="327" fill="#e3b341" xml:space="preserve">2026-07-10    558.0    446.0    320.8   1.39 ▲ caution</text><text x="22" y="348" fill="#e3b341" xml:space="preserve">2026-07-11    535.0    437.9    330.2   1.33 ▲ caution</text><text x="22" y="369" fill="#e3b341" xml:space="preserve">2026-07-12      0.0    437.9    330.2   1.33 ▲ caution</text><text x="22" y="390" fill="#c9d1d9" xml:space="preserve"></text><text x="22" y="411" fill="#e6edf3" xml:space="preserve">  Latest ACWR 1.33 (caution)</text><text x="22" y="432" fill="#6e7681" xml:space="preserve">  7-day monotony 2.24 · strain 6,875</text>
+</svg>
